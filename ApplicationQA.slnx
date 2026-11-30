@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../שיעור4/BL/BL.csproj" Id="3f6ac400-6889-4804-8389-05a0b3de5f00" />
+  <Project Path="../../../שיעור4/DAL/DAL.csproj" Id="63cd169e-02cc-4fc8-874f-887e9466e22b" />
+  <Project Path="../../Project/UI_WPF_QA/UI.csproj" />
+  <Project Path="ApplicationQA.csproj" />
+</Solution>
